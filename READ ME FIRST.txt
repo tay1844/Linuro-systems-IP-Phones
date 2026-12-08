@@ -1,0 +1,40 @@
+IP PHONE DOCUMENT SYSTEM - READ ME FIRST (Windows 10 / 11)
+
+STARTING
+1. Right-click IPPhoneDMS-Windows.zip and choose "Extract All".
+   Put the folder somewhere private, for example D:\IPPhoneDMS.
+2. Open the folder and double-click START (it may show as START.bat).
+   - If Windows says "Windows protected your PC", click "More info", then "Run anyway".
+   - The first start takes a few minutes. If Python is missing, it is installed
+     for you (internet needed that one time).
+3. Your browser opens. Create a password (at least 6 characters).
+
+Next time: double-click "IP Phone System" on your Desktop.
+Keep the black window open while working. Close it to stop.
+
+ADDING YOUR DOCUMENTS
+1. Click "Upload & History".
+2. In File Explorer, open your IP Phone folder, click the address bar and copy the path.
+3. Paste it into "import from a folder path" and click "Import folder".
+4. Wait until it shows "Finished". Click "File log" to see anything not read.
+Do the same for every new year or folder. New years appear automatically.
+Leave the year on "Detect automatically" unless the whole folder is one year.
+
+FINDING THINGS
+Type a name, extension, serial, IP or MAC in the top bar. On each result:
+Preview, Open file, Download, Show in folder, Correct.
+"Export to Excel" saves the search results.
+
+IF A YEAR OR FIELD IS WRONG
+"Details" changes the year of a whole file. "Correct" changes one record.
+Your original files are never changed.
+
+BACKUP (important)
+Close the black window, then copy the "data" folder to a safe place.
+It holds your uploaded copies, records and corrections.
+
+GOOD TO KNOW
+- Scanned PDFs (pictures of pages) are stored but their text cannot be searched.
+- If your office computer blocks installations, ask your IT team to install
+  Python 3.12 (64-bit), then double-click START.
+- More detail is in README.md.
